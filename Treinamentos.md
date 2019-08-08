@@ -9,4 +9,6 @@
 
 4 - [Curso preparatório para o RHCSA e RHCE V7](https://www.udemy.com/rhcsa-rhce/)<br>
 
+**Cursos atrelados aos cursos de CentOS**
+
 
